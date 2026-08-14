@@ -1,0 +1,37 @@
+{
+  "name": "discord-music-bot",
+  "version": "1.0.0",
+  "description": "High-quality Discord Music Bot with TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio",
+    "discloud:upload": "discloud upload"
+  },
+  "keywords": ["discord", "music", "bot", "typescript"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@discord-player/extractor": "^4.5.1",
+    "@discord-player/main": "^0.0.10",
+    "@prisma/client": "^5.20.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0",
+    "libsodium-wrappers": "^0.7.15",
+    "opusscript": "^0.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.6",
+    "prisma": "^5.20.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
